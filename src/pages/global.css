@@ -1,0 +1,51 @@
+:root {
+  --bg-main: #f9f9f9;
+  --primary-blue: #007bff;
+  --text-dark: #333333;
+  --text-muted: #888888;
+  
+  --mobile-width: 430px; 
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+body {
+  background-color: #121212; 
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+}
+
+#root {
+  width: 100%;
+  max-width: var(--mobile-width);
+  min-height: 100vh;
+  background-color: var(--bg-main);
+  position: relative; 
+  box-shadow: 0 0 50px rgba(0, 0, 0, 0.3);
+  overflow-x: hidden;
+}
+
+.screen {
+  padding: 20px;
+  padding-bottom: 80px;
+}
+
+button:focus, input:focus {
+  outline: 2px solid var(--primary-blue);
+  outline-offset: 2px;
+}
+/* Example of how your global container should look */
+.app-wrapper {
+  width: 100%;
+  max-width: 430px; /* Mobile standard */
+  margin: 0 auto;
+  position: relative; /* Helps child elements align */
+  min-height: 100vh;
+}

@@ -1,0 +1,332 @@
+/* --- GLOBAL WRAPPER --- */
+.login-wrapper {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: #050505;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  overflow-y: auto;
+  
+  /* HIDE SCROLLBAR */
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;     /* Firefox */
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+.login-wrapper::-webkit-scrollbar {
+  display: none;
+}
+
+.login-bg {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  height: auto;
+  z-index: 1;
+  opacity: 0.6;
+  pointer-events: none; /* Prevents background from interfering with clicks */
+}
+
+.login-container {
+  position: relative;
+  z-index: 10;
+  width: 100%;
+  max-width: 400px; /* Limits width on larger screens for mobile feel */
+  padding: 40px 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* --- HEADER --- */
+.login-header {
+  text-align: center;
+  margin-bottom: 30px;
+  width: 100%;
+}
+
+.login-logo {
+  width: 140px;
+  height: auto;
+  object-fit: contain;
+  margin-bottom: 20px;
+}
+
+.login-title {
+  color: #fff;
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.login-subtitle {
+  color: #888;
+  font-size: 14px;
+}
+
+/* --- FORM & INPUTS --- */
+.login-form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.input-group {
+  display: flex;
+  align-items: center;
+  background: #0f121d; /* Solid dark color to prevent transparency issues */
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 0 15px;
+  height: 56px;
+  transition: border-color 0.3s;
+}
+
+.input-group:focus-within {
+  border-color: #00e5ff;
+}
+
+.input-icon {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+  margin-right: 12px;
+}
+
+.login-input {
+  background: transparent !important;
+  border: none;
+  color: #fff !important;
+  width: 100%;
+  font-size: 15px;
+  outline: none;
+  padding: 10px 0;
+}
+
+/* FIX: Removes white background on Autofill */
+.login-input:-webkit-autofill,
+.login-input:-webkit-autofill:hover, 
+.login-input:-webkit-autofill:focus {
+  -webkit-text-fill-color: #fff !important;
+  -webkit-box-shadow: 0 0 0px 1000px #0f121d inset !important;
+  transition: background-color 5000s ease-in-out 0s;
+}
+
+.forgot-pw {
+  background: none;
+  border: none;
+  color: #00e5ff;
+  font-size: 13px;
+  align-self: center;
+  margin-top: 5px;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+/* --- SUBMIT BUTTON --- */
+.login-submit-btn {
+  height: 54px;
+  border-radius: 27px;
+  border: none;
+  outline: none;
+  background: linear-gradient(90deg, #00e5ff, #7000ff);
+  color: #fff;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: transform 0.1s, opacity 0.2s;
+}
+
+.login-submit-btn:active {
+  transform: scale(0.97);
+  opacity: 0.9;
+}
+
+/* --- SOCIAL SECTION --- */
+.social-divider {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  margin: 30px 0;
+  color: #444;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.social-divider::before, .social-divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.1);
+  margin: 0 15px;
+}
+
+.social-group {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.social-btn {
+  flex: 1;
+  height: 48px;
+  background: #161a25;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.social-btn:hover {
+  background: #1c212e;
+}
+
+/* --- FOOTER --- */
+.signup-prompt {
+  margin-top: 30px;
+  color: #888;
+  font-size: 14px;
+}
+
+.signup-prompt span {
+  color: #00e5ff;
+  font-weight: 600;
+  cursor: pointer;
+  margin-left: 5px;
+}
+
+/* --- ENTRANCE ANIMATIONS --- */
+
+/* The whole container slides up slightly and fades in */
+.login-container {
+  position: relative;
+  z-index: 10;
+  width: 100%;
+  max-width: 400px;
+  padding: 40px 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  animation: loginFadeUp 0.8s ease-out forwards;
+}
+
+@keyframes loginFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Staggered entrance for form elements */
+.login-logo {
+  animation: scaleIn 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+.input-group:nth-child(1) { animation: slideInLeft 0.5s ease-out 0.2s both; }
+.input-group:nth-child(2) { animation: slideInLeft 0.5s ease-out 0.3s both; }
+.login-submit-btn { animation: fadeInUpSmall 0.5s ease-out 0.4s both; }
+.social-divider, .social-group { animation: fadeIn 1s ease-out 0.6s both; }
+
+/* --- INTERACTIVE ANIMATIONS --- */
+
+/* Input Focus Effect */
+.input-group {
+  /* ... existing styles ... */
+  transition: all 0.3s ease;
+}
+
+.input-group:focus-within {
+  border-color: #00e5ff;
+  background: #161b2e;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(0, 229, 255, 0.1);
+}
+
+/* Submit Button Hover/Active */
+.login-submit-btn {
+  /* ... existing styles ... */
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.login-submit-btn:hover {
+  opacity: 0.9;
+  letter-spacing: 3px; /* Expands text slightly on hover */
+}
+
+.login-submit-btn:active {
+  transform: scale(0.96);
+}
+
+/* Shine effect on the button */
+.login-submit-btn::after {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(
+    to bottom right,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0.1) 50%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  transform: rotate(45deg);
+  animation: buttonShine 4s infinite;
+}
+
+/* Social Buttons Hover */
+.social-btn {
+  /* ... existing styles ... */
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.social-btn:active {
+  transform: scale(0.95);
+  background: #1c212e;
+}
+
+/* --- KEYFRAMES --- */
+
+@keyframes scaleIn {
+  from { opacity: 0; transform: scale(0.8); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes slideInLeft {
+  from { opacity: 0; transform: translateX(-20px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes fadeInUpSmall {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes buttonShine {
+  0% { transform: translateX(-150%) rotate(45deg); }
+  20%, 100% { transform: translateX(150%) rotate(45deg); }
+}

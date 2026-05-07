@@ -1,0 +1,398 @@
+/* --- Root & Container --- */
+.booking-page {
+  background: #050505;
+  color: #fff;
+  min-height: 100vh;
+  padding: 20px;
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  max-width: 500px; /* Standard mobile app width */
+  margin: 0 auto;
+}
+
+/* --- Header Section --- */
+.booking-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 30px;
+  padding-top: 10px;
+}
+
+.booking-header h2 {
+  font-size: 18px;
+  font-weight: 700;
+  margin: 0;
+  letter-spacing: 0.5px;
+}
+
+.back-btn {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.nav-icon-img {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+}
+
+/* --- Section Styling --- */
+.section-block {
+  margin-bottom: 24px;
+}
+
+.section-title {
+  font-size: 14px;
+  font-weight: 800;
+  color: #fff;
+  margin-bottom: 16px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* --- Ticket Selection Cards --- */
+.ticket-card {
+  background: #0d1117;
+  border: 1.5px solid #1a1f26;
+  border-radius: 16px;
+  padding: 18px;
+  margin-bottom: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  transition: all 0.25s ease-in-out;
+  cursor: pointer;
+}
+
+.ticket-card.active {
+  border-color: #00e5ff;
+  background: rgba(0, 229, 255, 0.04);
+  box-shadow: 0 0 15px rgba(0, 229, 255, 0.1);
+}
+
+.ticket-title-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.ticket-info h3 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.limit-tag {
+  background: #7000ff;
+  color: #fff;
+  font-size: 9px;
+  padding: 3px 8px;
+  border-radius: 6px;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.ticket-price {
+  color: #00e5ff;
+  font-size: 18px;
+  margin: 8px 0;
+  font-weight: 800;
+}
+
+.ticket-info ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.ticket-info li {
+  font-size: 11px;
+  color: #888;
+  margin-bottom: 4px;
+}
+
+/* --- Custom Radio Buttons --- */
+.radio-circle {
+  width: 22px;
+  height: 22px;
+  border: 2px solid #333;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 2px;
+}
+
+.ticket-card.active .radio-circle {
+  border-color: #00e5ff;
+}
+
+.radio-inner {
+  width: 12px;
+  height: 12px;
+  background: #00e5ff;
+  border-radius: 50%;
+  box-shadow: 0 0 10px #00e5ff;
+}
+
+/* --- Quantity/Stepper --- */
+.quantity-control {
+  background: #0d1117;
+  padding: 16px;
+  border-radius: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid #1a1f26;
+}
+
+.quantity-control span {
+  font-size: 14px;
+  color: #ccc;
+}
+
+.stepper {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.stepper button {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #1a1f26;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform 0.1s;
+}
+
+.stepper button:active {
+  transform: scale(0.9);
+}
+
+.stepper button:last-child {
+  background: #00e5ff;
+}
+
+.step-icon {
+  width: 14px;
+  height: 14px;
+  object-fit: contain;
+}
+
+.qty-num {
+  font-weight: 800;
+  font-size: 16px;
+  color: #fff;
+}
+
+/* --- Add-ons & Checkboxes --- */
+.addon-item {
+  background: #0d1117;
+  padding: 16px;
+  border-radius: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  border: 1px solid #1a1f26;
+  cursor: pointer;
+}
+
+.addon-text strong {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.addon-text span {
+  color: #7000ff;
+  font-weight: 800;
+  font-size: 14px;
+}
+
+.custom-checkbox {
+  width: 22px;
+  height: 22px;
+  border: 2px solid #333;
+  border-radius: 6px;
+  transition: all 0.2s;
+  position: relative;
+}
+
+.custom-checkbox.checked {
+  background-color: #00e5ff;
+  border-color: #00e5ff;
+  box-shadow: 0 0 10px rgba(0, 229, 255, 0.3);
+}
+
+/* Checkmark drawing for custom checkbox */
+.custom-checkbox.checked::after {
+  content: '';
+  position: absolute;
+  left: 6px;
+  top: 2px;
+  width: 6px;
+  height: 11px;
+  border: solid black;
+  border-width: 0 2.5px 2.5px 0;
+  transform: rotate(45deg);
+}
+
+/* --- Promo Input --- */
+.promo-input {
+  background: #0d1117;
+  border-radius: 14px;
+  padding: 6px 6px 6px 16px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border: 1px solid #1a1f26;
+}
+
+.input-icon-img {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}
+
+.promo-input input {
+  background: none;
+  border: none;
+  color: #fff;
+  flex: 1;
+  outline: none;
+  font-size: 14px;
+}
+
+.apply-btn {
+  background: #00e5ff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 10px;
+  font-weight: 800;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+/* --- Summary & Total --- */
+.price-summary {
+  background: #0d1117;
+  padding: 20px;
+  border-radius: 20px;
+  margin-top: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  font-size: 14px;
+  color: #888;
+}
+
+.total-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid #222;
+  padding-top: 16px;
+  margin-top: 12px;
+}
+
+.total-row strong {
+  font-size: 16px;
+}
+
+.total-amount {
+  color: #00e5ff;
+  font-size: 22px !important;
+  font-weight: 900;
+}
+
+/* --- Main Action Button --- */
+.payment-btn {
+  width: 100%;
+  margin-top: 30px;
+  margin-bottom: 20px;
+  background: linear-gradient(90deg, #00e5ff 0%, #7000ff 100%);
+  border: none;
+  color: #fff;
+  padding: 18px;
+  border-radius: 16px;
+  font-weight: 800;
+  font-size: 15px;
+  cursor: pointer;
+  box-shadow: 0 4px 20px rgba(112, 0, 255, 0.3);
+  transition: transform 0.2s;
+}
+
+.payment-btn:active {
+  transform: scale(0.98);
+}
+
+/* --- Utilities --- */
+.fade-in {
+  animation: fadeIn 0.4s ease-in;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* --- Popup Styles --- */
+.global-popup {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 9999;
+  min-width: 280px;
+  padding: 20px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.8);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+}
+
+.global-popup.success {
+  background: rgba(0, 229, 255, 0.95);
+  color: #000;
+  font-weight: 800;
+}
+
+.global-popup.error {
+  background: rgba(255, 59, 48, 0.95);
+  color: #fff;
+  font-weight: 700;
+}
+
+.popup-content {
+  font-size: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: center;
+}
+
+/* Specific Animation for popup */
+.fade-in {
+  animation: popupScale 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+@keyframes popupScale {
+  from { opacity: 0; transform: translate(-50%, -40%) scale(0.8); }
+  to { opacity: 1; transform: translate(-50%, -50%) scale(1); }
+}
