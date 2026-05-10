@@ -2,7 +2,6 @@ import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import './Booking.css';
 
-// Asset Imports
 import backIcon from '../assets/icon_back.png';
 import promoIcon from '../assets/icon_promo.png';
 import plusIcon from '../assets/icon_plus.png';
@@ -11,12 +10,10 @@ import minusIcon from '../assets/icon_minus.png';
 const Booking = () => {
   const navigate = useNavigate();
   
-  // Existing States
   const [selectedTicket, setSelectedTicket] = useState('Standard');
   const [quantity, setQuantity] = useState(1);
   const [addons, setAddons] = useState({ merch: false, food: false, parking: false });
 
-  // New Popup States
   const [popup, setPopup] = useState({ show: false, message: '', type: '' });
 
   const tickets = [
@@ -25,25 +22,20 @@ const Booking = () => {
     { id: 'Early', name: 'Early Bird', price: 99, desc: ['Limited seats', 'General admission', 'Early entry'], tag: 'Limited' }
   ];
 
-  // Function to handle Promo Click
   const handleApplyPromo = () => {
     setPopup({ show: true, message: 'Timeout for this promo, can’t apply', type: 'error' });
     
-    // Hide after 3 seconds (standard for errors)
     setTimeout(() => {
       setPopup({ show: false, message: '', type: '' });
     }, 3000);
   };
 
-  // Function to handle Payment Click
   const handlePayment = () => {
     setPopup({ show: true, message: 'Payment Approved!', type: 'success' });
     
-    // Hide after 5 seconds as requested
     setTimeout(() => {
       setPopup({ show: false, message: '', type: '' });
-      // Optional: navigate home after approval
-      // navigate('/'); 
+   
     }, 5000);
   };
 
@@ -55,7 +47,6 @@ const Booking = () => {
 
   return (
     <div className="booking-page">
-      {/* POPUP COMPONENT */}
       {popup.show && (
         <div className={`global-popup ${popup.type} fade-in`}>
           <div className="popup-content">
@@ -72,7 +63,6 @@ const Booking = () => {
       </header>
 
       <main className="booking-content">
-        {/* Ticket Types Section */}
         <div className="section-block">
           {tickets.map(ticket => (
             <div 
@@ -97,7 +87,6 @@ const Booking = () => {
           ))}
         </div>
 
-        {/* Quantity Section */}
         <div className="section-block">
           <h3 className="section-title">Quantity</h3>
           <div className="quantity-control">
@@ -114,7 +103,6 @@ const Booking = () => {
           </div>
         </div>
 
-        {/* Add-ons Section */}
         <div className="section-block">
           <h3 className="section-title">Add-ons</h3>
           {['merch', 'food', 'parking'].map((item) => (
@@ -128,7 +116,6 @@ const Booking = () => {
           ))}
         </div>
 
-        {/* Promo Code Section */}
         <div className="section-block">
           <h3 className="section-title">Promo Code</h3>
           <div className="promo-input">
@@ -138,7 +125,6 @@ const Booking = () => {
           </div>
         </div>
 
-        {/* Price Summary */}
         <div className="price-summary">
           <h3 className="section-title">Price Summary</h3>
           <div className="summary-row">

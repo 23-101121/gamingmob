@@ -1,4 +1,3 @@
-/* --- Root & Container --- */
 .booking-page {
   background: #050505;
   color: #fff;
@@ -9,7 +8,6 @@
   margin: 0 auto;
 }
 
-/* --- Header Section --- */
 .booking-header {
   display: flex;
   align-items: center;
@@ -41,7 +39,6 @@
   object-fit: contain;
 }
 
-/* --- Section Styling --- */
 .section-block {
   margin-bottom: 24px;
 }
@@ -55,7 +52,6 @@
   letter-spacing: 1px;
 }
 
-/* --- Ticket Selection Cards --- */
 .ticket-card {
   background: #0d1117;
   border: 1.5px solid #1a1f26;
@@ -116,7 +112,6 @@
   margin-bottom: 4px;
 }
 
-/* --- Custom Radio Buttons --- */
 .radio-circle {
   width: 22px;
   height: 22px;
@@ -140,7 +135,6 @@
   box-shadow: 0 0 10px #00e5ff;
 }
 
-/* --- Quantity/Stepper --- */
 .quantity-control {
   background: #0d1117;
   padding: 16px;
@@ -195,7 +189,6 @@
   color: #fff;
 }
 
-/* --- Add-ons & Checkboxes --- */
 .addon-item {
   background: #0d1117;
   padding: 16px;
@@ -235,7 +228,6 @@
   box-shadow: 0 0 10px rgba(0, 229, 255, 0.3);
 }
 
-/* Checkmark drawing for custom checkbox */
 .custom-checkbox.checked::after {
   content: '';
   position: absolute;
@@ -248,7 +240,6 @@
   transform: rotate(45deg);
 }
 
-/* --- Promo Input --- */
 .promo-input {
   background: #0d1117;
   border-radius: 14px;
@@ -284,7 +275,6 @@
   cursor: pointer;
 }
 
-/* --- Summary & Total --- */
 .price-summary {
   background: #0d1117;
   padding: 20px;
@@ -320,7 +310,6 @@
   font-weight: 900;
 }
 
-/* --- Main Action Button --- */
 .payment-btn {
   width: 100%;
   margin-top: 30px;
@@ -341,7 +330,6 @@
   transform: scale(0.98);
 }
 
-/* --- Utilities --- */
 .fade-in {
   animation: fadeIn 0.4s ease-in;
 }
@@ -351,7 +339,6 @@
   to { opacity: 1; transform: translateY(0); }
 }
 
-/* --- Popup Styles --- */
 .global-popup {
   position: fixed;
   top: 50%;
@@ -387,7 +374,6 @@
   align-items: center;
 }
 
-/* Specific Animation for popup */
 .fade-in {
   animation: popupScale 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
 }

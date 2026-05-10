@@ -1,4 +1,3 @@
-/* --- CORE CONTAINER --- */
 .home-container {
   background: #050505;
   min-height: 100vh;
@@ -9,7 +8,6 @@
   overflow: hidden;
 }
 
-/* --- ANIMATIONS --- */
 @keyframes fadeIn {
   from { opacity: 0; }
   to { opacity: 1; }
@@ -27,7 +25,6 @@
   animation: slideUp 0.6s ease-out 0.2s forwards; 
 }
 
-/* --- HEADER & NOTIFICATION --- */
 .home-header {
   display: flex;
   justify-content: space-between;
@@ -59,7 +56,6 @@
   box-shadow: 0 0 8px #7000ff;
 }
 
-/* --- MAIN BODY --- */
 .home-main {
   flex: 1;
   overflow-y: auto;
@@ -77,7 +73,6 @@
 }
 .search-bar input { background: none; border: none; color: #fff; outline: none; flex: 1; font-size: 14px; }
 
-/* --- FEATURED SECTION --- */
 .featured-card {
   position: relative;
   height: 220px;
@@ -109,7 +104,6 @@
 }
 .feat-btn:active { transform: scale(0.95); }
 
-/* --- CATEGORIES --- */
 .category-scroll { display: flex; gap: 15px; overflow-x: auto; padding: 20px 0; scrollbar-width: none; }
 .cat-card { display: flex; flex-direction: column; align-items: center; gap: 8px; opacity: 0.5; min-width: 65px; transition: opacity 0.3s ease; }
 .cat-card.active { opacity: 1; }
@@ -121,7 +115,6 @@
 .cat-card.active .cat-icon-bg { border-color: #00e5ff; background: rgba(0, 229, 255, 0.05); }
 .cat-icon-bg img { width: 28px; height: 28px; object-fit: contain; }
 
-/* --- TRENDING --- */
 .section-title { display: flex; justify-content: space-between; align-items: center; margin: 10px 0 15px; }
 .section-title h3 { font-size: 16px; font-weight: 800; }
 .view-all { color: #00e5ff; background: none; border: none; font-size: 12px; cursor: pointer; }
@@ -135,7 +128,6 @@
 .tag.live { background: #ff2d55; }
 .tag.hot { background: #ff9500; }
 
-/* --- PUBG BANNER --- */
 .upcoming-banner {
   height: 120px; border-radius: 20px; overflow: hidden; position: relative;
   border: 1px solid rgba(255, 255, 255, 0.05);

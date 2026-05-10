@@ -3,7 +3,6 @@ import { useNavigate } from 'react-router-dom';
 import Navbar from '../components/Navbar';
 import './Home.css';
 
-// Assets
 import featuredImg from '../assets/featured_box.png';
 import starIcon from '../assets/star_icon.png';
 import valorantImg from '../assets/valorant_trending.png';
@@ -12,7 +11,6 @@ import pubgBanner from '../assets/pubg_mobile.png';
 import avatarImg from '../assets/user_avatar.png';
 import notificationIcon from '../assets/notification_icon.png';
 
-// Category Icons
 import gamingIcon from '../assets/cat_gaming.png';
 import esportsIcon from '../assets/cat_esports.png';
 import techIcon from '../assets/cat_tech.png';
@@ -32,7 +30,6 @@ const Home = () => {
 
   return (
     <div className="home-container fade-in">
-      {/* --- HEADER --- */}
       <header className="home-header">
         <div className="header-left">
           <img src={avatarImg} className="profile-avatar" alt="User" />
@@ -50,13 +47,11 @@ const Home = () => {
       </header>
 
       <main className="home-main">
-        {/* Search */}
         <div className="search-bar">
           <i className="bi bi-search"></i>
           <input type="text" placeholder="Search events, tournaments..." />
         </div>
 
-        {/* Featured Section */}
         <section className="featured-section slide-up">
           <div className="featured-card">
             <img src={featuredImg} className="card-bg" alt="Featured" />
@@ -74,7 +69,6 @@ const Home = () => {
           </div>
         </section>
 
-        {/* Categories */}
         <div className="category-scroll slide-up-delayed">
           {categories.map((cat) => (
             <div key={cat.id} className={`cat-card ${cat.active ? 'active' : ''}`}>
@@ -86,7 +80,6 @@ const Home = () => {
           ))}
         </div>
 
-        {/* Trending Events */}
         <section className="section-group slide-up-delayed">
           <div className="section-title">
             <h3>TRENDING EVENTS</h3>
@@ -112,7 +105,6 @@ const Home = () => {
           </div>
         </section>
 
-        {/* Upcoming PUBG Banner */}
         <section className="section-group slide-up-delayed">
           <div className="section-title">
             <h3>UPCOMING EVENTS</h3>

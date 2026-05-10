@@ -8,6 +8,10 @@ import Login from './pages/Login';
 import Home from './pages/Home';
 import EventDetails from './pages/EventDetails';
 import Booking from './pages/Booking';
+import MyTicket from './pages/MyTicket';
+import NotificationsPage from './pages/NotificationsPage';
+import RateAppPage from './pages/RateAppPage';
+import VenueMap from './pages/VenueMap';
 
 const AppRouter = () => {
   return (
@@ -21,6 +25,13 @@ const AppRouter = () => {
          <Route path="/home" element={<Home />} />
           <Route path="/event" element={<EventDetails />} />
           <Route path="/booking" element={<Booking />} />
+          <Route path="/ticket" element={<MyTicket />} />
+         <Route path="/notifications" element={<NotificationsPage />} />
+         <Route path="/profile" element={<RateAppPage />} />
+         <Route path="/venuemap" element={<VenueMap />} />
+
+
+
 
 
 

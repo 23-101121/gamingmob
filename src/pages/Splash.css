@@ -1,18 +1,17 @@
-/* Container takes full viewport */
 .splash-screen {
   position: relative;
   width: 100vw;
   height: 120vh;
-  background-color: #000; /* Fallback */
+  background-color: #000; 
   display: flex;
   flex-direction: column;
   align-items: center;
   overflow: hidden;
   color: #fff;
-  font-family: 'Orbitron', sans-serif; /* Recommended for gaming UI */
+  font-family: 'Orbitron', sans-serif;
 }
 .splash-wrapper {
-  position: absolute; /* Takes up the full space of the #root */
+  position: absolute; 
   top: 0;
   left: 0;
   width: 100%;
@@ -22,7 +21,7 @@
   flex-direction: column;
   align-items: center;
   overflow: hidden;
-  z-index: 999; /* Ensure it stays above other content */
+  z-index: 999; 
 }
 
 .splash-bg {
@@ -49,7 +48,7 @@
 }
 
 .splash-title {
-  font-family: 'Orbitron', sans-serif; /* Best if you import this font */
+  font-family: 'Orbitron', sans-serif;
   color: #00e5ff;
   font-size: 32px;
   letter-spacing: 6px;

@@ -13,19 +13,16 @@ const Navbar = () => {
   return (
     <nav className="bottom-nav">
       <div className="nav-container">
-        {/* Home */}
         <NavLink to="/home" className={({ isActive }) => isActive ? "nav-item active" : "nav-item"}>
           <img src={homeIcon} className="nav-custom-icon" alt="Home" />
           <span>Home</span>
         </NavLink>
 
-        {/* Events */}
         <NavLink to="/event" className={({ isActive }) => isActive ? "nav-item active" : "nav-item"}>
           <img src={eventsIcon} className="nav-custom-icon" alt="Events" />
           <span>Events</span>
         </NavLink>
 
-        {/* Floating Center Logo - Wrapped in a spacer to maintain flex gap */}
         <div className="nav-center-wrapper">
           <div className="nav-center-btn">
             <div className="logo-glow-wrap">
@@ -34,13 +31,11 @@ const Navbar = () => {
           </div>
         </div>
 
-        {/* Tickets */}
         <NavLink to="/ticket" className={({ isActive }) => isActive ? "nav-item active" : "nav-item"}>
           <img src={ticketsIcon} className="nav-custom-icon" alt="Ticket" />
           <span>Ticket</span>
         </NavLink>
 
-        {/* Profile */}
         <NavLink to="/profile" className={({ isActive }) => isActive ? "nav-item active" : "nav-item"}>
           <img src={profileIcon} className="nav-custom-icon" alt="Profile" />
           <span>Profile</span>

@@ -11,16 +11,13 @@ const OnboardingTwo = () => {
     <div className="onboarding-wrapper">
       <img src={bgImg} className="ob-bg" alt="" />
 
-      {/* Hero Section - QR Ticket */}
       <div className="ob-hero">
         <div className="ticket-container">
           <img src={ticketImg} className="ob-ticket" alt="VIP Access Ticket" />
-          {/* Optional: Add a CSS glow effect behind the ticket */}
           <div className="ticket-glow"></div>
         </div>
       </div>
 
-      {/* Content Section */}
       <div className="ob-content">
         <h1 className="ob-title">Book Tickets</h1>
         <p className="ob-description">
@@ -28,7 +25,6 @@ const OnboardingTwo = () => {
         </p>
       </div>
 
-      {/* Navigation Footer */}
       <div className="ob-footer">
         <button className="skip-btn" onClick={() => navigate('/login')}>Skip</button>
         
@@ -41,7 +37,6 @@ const OnboardingTwo = () => {
         <button className="next-circle-btn" onClick={() => navigate('/onboardingthree')}>
           <div className="arrow-icon">→</div>
           <svg className="progress-ring">
-            {/* Increase dashoffset to show 66% progress */}
             <circle cx="25" cy="25" r="23" style={{ strokeDashoffset: '50' }} />
           </svg>
         </button>

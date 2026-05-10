@@ -1,0 +1,267 @@
+.ticket-screen {
+  background-color: #05080d;
+  color: #ffffff;
+  min-height: 100vh;
+  padding: 20px;
+  font-family: 'Inter', sans-serif;
+}
+
+.ticket-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.nav-btn {
+  background: #1a1f26;
+  border: 1px solid #2d343d;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+.nav-btn img {
+  width: 20px;
+}
+
+.nav-title {
+  text-align: center;
+}
+
+.nav-title h2 {
+  font-size: 16px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  margin: 0;
+}
+
+.nav-title span {
+  font-size: 10px;
+  color: #888;
+  display: block;
+  margin-top: 4px;
+}
+
+.hub-info {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 5px;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.brand { color: #00d1ff; }
+.ticket-id-top { color: #444; }
+
+.digital-ticket {
+  background-color: #0d121a;
+  border: 1px solid #1c2530;
+  border-radius: 25px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.banner-img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  opacity: 0.7;
+}
+
+.ticket-banner {
+  position: relative;
+}
+
+.banner-overlay {
+  position: absolute;
+  bottom: 15px;
+  left: 20px;
+}
+
+.event-label {
+  color: #00d1ff;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.event-name {
+  font-size: 18px;
+  font-weight: 900;
+  margin: 5px 0 0 0;
+}
+
+.ticket-details {
+  padding: 20px;
+}
+
+.detail-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.label-group {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-bottom: 5px;
+}
+
+.item-icon { width: 12px; }
+
+.detail-item span {
+  font-size: 9px;
+  color: #888;
+  font-weight: 700;
+}
+
+.detail-item p {
+  font-size: 12px;
+  font-weight: 800;
+  margin: 0;
+}
+
+.cyan-text { color: #00d1ff; }
+
+.divider-line {
+  border-top: 1px dotted #2d343d;
+  margin: 15px 0;
+}
+
+.holder-grid, .meta-grid {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.qr-box {
+  display: flex;
+  justify-content: center;
+  margin: 10px 0;
+}
+
+.qr-bg {
+  background: white;
+  padding: 15px;
+  border-radius: 20px;
+}
+
+.qr-code {
+  width: 160px;
+  height: 160px;
+}
+
+.perforation {
+  display: flex;
+  align-items: center;
+  margin: 25px -20px;
+}
+
+.punch {
+  width: 25px;
+  height: 25px;
+  background-color: #05080d;
+  border-radius: 50%;
+}
+
+.punch.left { margin-left: -12.5px; }
+.punch.right { margin-right: -12.5px; }
+
+.dashed-line {
+  flex-grow: 1;
+  border-top: 2px dashed #1c2530;
+}
+
+.seat-row {
+  display: flex;
+  gap: 15px;
+}
+
+.seat-card {
+  flex: 1;
+  background: rgba(0, 209, 255, 0.05);
+  border: 1px solid #1c2530;
+  padding: 15px;
+  border-radius: 15px;
+  text-align: center;
+}
+
+.seat-card span {
+  font-size: 9px;
+  color: #888;
+  display: block;
+  margin-bottom: 5px;
+}
+
+.countdown-container {
+  background: rgba(255,255,255,0.02);
+  border-radius: 20px;
+  padding: 20px;
+  margin: 20px 0;
+  text-align: center;
+  border: 1px solid #1c2530;
+}
+
+.count-label {
+  font-size: 10px;
+  color: #666;
+  font-weight: 800;
+  display: block;
+  margin-bottom: 15px;
+}
+
+.timer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+
+.time-unit {
+  display: flex;
+  flex-direction: column;
+}
+
+.time-unit span {
+  font-size: 24px;
+  font-weight: 900;
+}
+
+.time-unit label {
+  font-size: 9px;
+  color: #444;
+  margin-top: 5px;
+}
+
+.sep {
+  font-size: 20px;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.map-button {
+  width: 100%;
+  background: linear-gradient(90deg, #00b8ff 0%, #7d44ff 100%);
+  border: none;
+  padding: 18px;
+  border-radius: 20px;
+  color: white;
+  font-weight: 800;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(0, 184, 255, 0.3);
+}
+
+.btn-icon {
+  width: 18px;
+  filter: brightness(0) invert(1);
+}

@@ -4,19 +4,16 @@ import Navbar from '../components/Navbar';
 import '../pages/global.css'; 
 import './EventDetails.css';
 
-// Header & Hero Assets
 import eventHeaderImg from '../assets/featured_box.png';
 import notificationIcon from '../assets/notification_icon.png';
 import avatarImg from '../assets/user_avatar.png';
 import mapImg from '../assets/location_map.png';
 
-// PNG Stat Icons
 import attendeesIcon from '../assets/stat_attendees.png';
 import gamesIcon from '../assets/stat_games.png';
 import speakersIcon from '../assets/stat_speakers.png';
 import prizeIcon from '../assets/stat_prize.png';
 
-// Highlight Thumbnails
 import esportsThumb from '../assets/highlight_esports.png';
 import expoThumb from '../assets/highlight_expo.png';
 import liveThumb from '../assets/highlight_live.png';
@@ -34,7 +31,6 @@ const EventDetails = () => {
 
   return (
     <div className="event-page fade-in">
-      {/* --- TOP HEADER --- */}
       <header className="event-header-nav">
         <div className="header-left">
           <img src={avatarImg} className="profile-avatar" alt="User" />
@@ -53,14 +49,12 @@ const EventDetails = () => {
       </header>
 
       <main className="event-main-content">
-        {/* --- HERO BANNER --- */}
         <div className="hero-section">
           <img src={eventHeaderImg} alt="Egypt Gaming Festival" className="hero-bg" />
         
           <div className="hero-tag">★ FEATURED GAME</div>
         </div>
 
-        {/* --- EVENT INFO & STATS --- */}
         <section className="event-intro">
           <h1>EGYPT GAMING FESTIVAL 2025</h1>
           <p className="slogan">PLAY. WIN. CLAIM YOUR GLORY.</p>
@@ -92,7 +86,6 @@ const EventDetails = () => {
           </div>
         </section>
 
-        {/* --- TABS --- */}
         <div className="event-tabs">
           <button className="tab active">About</button>
           <button className="tab">Schedule</button>
@@ -100,7 +93,6 @@ const EventDetails = () => {
           <button className="tab">Games</button>
         </div>
 
-        {/* --- HIGHLIGHTS --- */}
         <section className="highlights-section">
           <h3 className="section-label">EVENT HIGHLIGHTS</h3>
           <div className="highlights-grid">
@@ -123,7 +115,6 @@ const EventDetails = () => {
           </div>
         </section>
 
-        {/* --- INFORMATION CARD --- */}
         <section className="info-card">
           <h3>EVENT INFORMATION</h3>
           <div className="info-flex">

@@ -41,11 +41,10 @@ button:focus, input:focus {
   outline: 2px solid var(--primary-blue);
   outline-offset: 2px;
 }
-/* Example of how your global container should look */
 .app-wrapper {
   width: 100%;
-  max-width: 430px; /* Mobile standard */
+  max-width: 430px;
   margin: 0 auto;
-  position: relative; /* Helps child elements align */
+  position: relative;
   min-height: 100vh;
 }
